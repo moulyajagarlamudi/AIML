@@ -1,0 +1,27 @@
+[
+  {
+    "instruction": "Suggest a recipe based on the following ingredients.",
+    "input": "Egg, Onions",
+    "output": "Omelette: \n1. Chop onions. \n2. Whisk eggs with salt and pepper. \n3. Heat pan with oil, saute onions. \n4. Pour eggs, cook until firm. serve hot."
+  },
+  {
+    "instruction": "Suggest a recipe based on the following ingredients.",
+    "input": "Chicken, Rice, Spices",
+    "output": "Chicken Biryani: \n1. Marinate chicken with spices. \n2. Cook rice separately. \n3. Layer chicken and rice. \n4. Steam (dum) for 20 mins."
+  },
+  {
+    "instruction": "Suggest a recipe based on the following ingredients.",
+    "input": "Tomato, Pasta, Garlic",
+    "output": "Tomato Pasta: \n1. Boil pasta. \n2. Saut\u00e9 garlic in olive oil. \n3. Add chopped tomatoes and simmer. \n4. Mix pasta with sauce."
+  },
+  {
+    "instruction": "Suggest a recipe based on the following ingredients.",
+    "input": "Bread, Cheese, Butter",
+    "output": "Grilled Cheese: \n1. Butter bread slices. \n2. Place cheese between slices. \n3. Grill on pan until golden brown."
+  },
+  {
+    "instruction": "Suggest a recipe based on the following ingredients.",
+    "input": "Milk, Sugar, Tea Powder",
+    "output": "Masala Chai: \n1. Boil water with tea powder. \n2. Add milk and sugar. \n3. Boil again and strain."
+  }
+]

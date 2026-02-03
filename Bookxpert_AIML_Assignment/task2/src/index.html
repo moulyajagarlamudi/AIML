@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍳 Recipe ChefBot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍳 Recipe ChefBot</h1>
+            <p class="subtitle">Enter your available ingredients, and I'll suggest a recipe!</p>
+        </header>
+
+        <div class="chat-container">
+            <div id="chatMessages" class="chat-messages">
+                <div class="message bot-message">
+                    <div class="message-content">
+                        <strong>ChefBot:</strong> Hello! I'm your personal recipe assistant. Tell me what ingredients you have, and I'll create a delicious recipe for you!
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-container">
+                <input 
+                    type="text" 
+                    id="ingredientsInput" 
+                    placeholder="e.g., Egg, Onions, Tomatoes..."
+                    autocomplete="off"
+                />
+                <button id="sendButton" onclick="getRecipe()">
+                    <span id="buttonText">Get Recipe</span>
+                    <span id="buttonLoader" class="loader hidden"></span>
+                </button>
+            </div>
+        </div>
+
+        <footer>
+            <p class="info">⚠️ Ensure the backend API is running on <code>http://127.0.0.1:8000</code></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
